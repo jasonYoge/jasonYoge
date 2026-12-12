@@ -1,6 +1,8 @@
 # Hi, I'm Jason 👋
 
-IT Engineer
+**IT Engineer**
+
+I build web apps and browser extensions that make everyday workflows easier.
 
 ### Connect with me:
 
