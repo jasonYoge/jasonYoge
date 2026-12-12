@@ -15,13 +15,6 @@ I'm a senior frontend engineer building independent products. I've worked on CRM
 
 <br />
 
----
-
-### 📕 Latest Blog Posts
-<!-- BLOG-POST-LIST:START -->
-- [CJS和ESM跨规范引用的分析](https://jasonyoge.github.io/posts/CJS和ESM跨规范引用的分析)
-- [数据库事务的理解及其应用场景](https://jasonyoge.github.io/posts/数据库事务的应用场景)
-<!-- BLOG-POST-LIST:END -->
 
 ---
 
