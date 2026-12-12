@@ -1,15 +1,11 @@
-### Hi there, I'm Jason - [jasonYoge][website] 👋
+# Hi, I'm Jason 👋
 
-[![Website](https://img.shields.io/website?label=jasonyoge.github.io&style=for-the-badge&url=https%3A%2F%2Fjasonyoge.github.io)](https://jasonyoge.github.io/)
+I'm a senior frontend engineer building independent products. I've worked on CRM and other complex business tools, and I enjoy making them easier to use.
 
-## I'm a UI dever.
+- [Booksmarky](https://books-marky.com/) is a Chrome extension that uses AI to suggest folders for your bookmarks.
+- [Model Ledger](https://www.modelledger.trade/) is a preview of a marketplace for AI model access.
 
-- 🔭 The simplest tech lover who wants to make the world better.
-- 🌱 Leraning to be a good dev forever.
-- 👯 Try my best to do things better.
-- 🥅 2021 Goals: a nice vacation🏖️.
-- 📫 How to catch me: [with my email][email] or [leave a comment on my website][website].
-- ⚡ Fun fact: reading, movie, tech and live.
+[Portfolio][website] · [Email][email]
 
 ### Connect with me:
 
