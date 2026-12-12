@@ -1,11 +1,6 @@
 # Hi, I'm Jason 👋
 
-I'm a senior frontend engineer building independent products. I've worked on CRM and other complex business tools, and I enjoy making them easier to use.
-
-- [Booksmarky](https://books-marky.com/) is a Chrome extension that uses AI to suggest folders for your bookmarks.
-- [Model Ledger](https://www.modelledger.trade/) is a preview of a marketplace for AI model access.
-
-[Portfolio][website] · [Email][email]
+IT Engineer
 
 ### Connect with me:
 
